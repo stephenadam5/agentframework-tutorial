@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microsoft Agent Framework — Interactive Tutorials</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+<!-- ==================== NAVIGATION ==================== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#/" class="nav-logo" id="navLogo">
+      <span class="logo-icon">⬡</span> Agent Framework <span class="accent">Tutorials</span>
+    </a>
+    <div class="nav-center" id="navCenter"></div>
+    <div class="nav-right" id="navRight"></div>
+    <div class="nav-progress"><div class="nav-progress-bar" id="readingProgress"></div></div>
+  </div>
+</nav>
+
+<!-- ==================== HUB VIEW ==================== -->
+<div id="hubView" class="view">
+  <section class="hub-hero">
+    <div class="hero-bg-grid"></div>
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge animate-in">
+        <span class="pulse-dot"></span> 8 Interactive Tutorials — No API Keys Needed
+      </div>
+      <h1 class="hero-title animate-in">
+        Master the<br>
+        <span class="gradient-text">Agent Framework</span>
+      </h1>
+      <p class="hero-description animate-in">
+        From your first chatbot to production multi-agent systems.
+        Hands-on tutorials with simulated outputs — learn by building.
+      </p>
+    </div>
+  </section>
+
+  <section class="hub-tracks">
+    <div class="hub-container">
+      <div class="track-section" id="trackBeginner">
+        <div class="track-header reveal">
+          <div class="track-badge beginner">Beginner</div>
+          <h2>Getting Started</h2>
+          <p>Learn the fundamentals — agents, tools, and conversations</p>
+        </div>
+        <div class="tutorial-grid" id="gridBeginner"></div>
+      </div>
+      <div class="track-section" id="trackIntermediate">
+        <div class="track-header reveal">
+          <div class="track-badge intermediate">Intermediate</div>
+          <h2>Building Blocks</h2>
+          <p>Master core features — RAG, middleware, and memory</p>
+        </div>
+        <div class="tutorial-grid" id="gridIntermediate"></div>
+      </div>
+      <div class="track-section" id="trackAdvanced">
+        <div class="track-header reveal">
+          <div class="track-badge advanced">Advanced</div>
+          <h2>Expert Patterns</h2>
+          <p>Multi-agent workflows, composition, and deployment</p>
+        </div>
+        <div class="tutorial-grid" id="gridAdvanced"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Built for educational purposes. All outputs are simulated. <a href="https://github.com/microsoft/agent-framework" target="_blank">View on GitHub</a></p>
+    </div>
+  </footer>
+</div>
+
+<!-- ==================== TUTORIAL VIEW ==================== -->
+<div id="tutorialView" class="view" style="display:none;">
+  <section class="tutorial-hero" id="tutorialHero"></section>
+  <div id="tutorialSteps"></div>
+  <section class="step-section alt" id="tutorialConclusion" style="display:none;"></section>
+  <footer class="footer">
+    <div class="container">
+      <p>Built for educational purposes. All outputs are simulated. <a href="https://github.com/microsoft/agent-framework" target="_blank">View on GitHub</a></p>
+    </div>
+  </footer>
+</div>
+
+<script src="tutorials.js?v=3"></script>
+<script src="app.js?v=3"></script>
+</body>
+</html>
